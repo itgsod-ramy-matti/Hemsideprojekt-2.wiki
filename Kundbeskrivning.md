@@ -1,1 +1,2 @@
-hkk
+blombackaskolan har en dåligt hem sida och krångligt, så har de bett mig att fixa en bättre hem sida lättare att använda, fint designat, Med inloggning för elever och lärarna, mat recept och schema.
+skolans gammal hem sida http://www.blombackaskolan.nu
